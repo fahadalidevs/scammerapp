@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="divider_height">1dp</dimen>
+
+    <!-- Screen rhythm -->
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_padding">18dp</dimen>
+
+    <!-- Corner radii -->
+    <dimen name="radius_card">22dp</dimen>
+    <dimen name="radius_card_large">28dp</dimen>
+    <dimen name="radius_tile">20dp</dimen>
+    <dimen name="radius_field">16dp</dimen>
+    <dimen name="radius_pill">999dp</dimen>
+
+    <!-- Bottom navigation -->
+    <dimen name="bottom_nav_height">66dp</dimen>
+    <dimen name="scan_fab_size">58dp</dimen>
+</resources>

@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Scam Scanner</string>
+
+    <string name="app_title">Scam Scanner</string>
+    <string name="app_subtitle">Check a code before you trust it.</string>
+    <string name="works_offline">Offline</string>
+
+    <string name="hero_title">Scan QR codes and barcodes</string>
+    <string name="hero_subtitle">Point your camera at any code — QR, Data Matrix, EAN, Code 128 — and see where it leads before you open it.</string>
+    <string name="open_camera">Open camera</string>
+
+    <string name="check_link_title">Check a link or message</string>
+    <string name="check_link_hint">Paste anything you received, in case the code was printed or sent to you.</string>
+    <string name="url_hint">Link or message</string>
+    <string name="check_button">Check it</string>
+    <string name="empty_url">Paste a link or message first</string>
+
+    <string name="recent_scans">Recent scans</string>
+    <string name="clear_history">Clear</string>
+    <string name="no_history">Nothing scanned yet. Codes you check will be listed here so you can look at them again.</string>
+    <string name="history_meta">%1$s · %2$d/100 · %3$s</string>
+    <string name="scanned_format">Scanned format: %1$s</string>
+
+    <string name="camera_permission_needed">Camera access is needed to scan codes.</string>
+    <string name="camera_permission_rationale">Allow camera access in Settings to scan codes.</string>
+
+    <string name="scan_hint">Align the code inside the frame</string>
+    <string name="torch_on">Toggle torch</string>
+    <string name="close_scanner">Close scanner</string>
+
+    <string name="scan_result">Scan result</string>
+    <string name="back">Back</string>
+    <string name="risk_score">RISK SCORE</string>
+    <string name="safe">Looks safe</string>
+    <string name="low_risk">Low risk</string>
+    <string name="medium_risk">Medium risk</string>
+    <string name="high_risk">High risk</string>
+    <string name="summary_safe">No scam patterns were found. Still make sure you know who sent this code.</string>
+    <string name="summary_low">A couple of minor warning signs. Read it carefully before you act on it.</string>
+    <string name="summary_medium">Several signs of a scam. Do not enter passwords, PINs or card details.</string>
+    <string name="summary_high">This looks like a scam. Do not open it, share it or send anyone any money.</string>
+    <string name="why_flagged">What we found</string>
+    <string name="nothing_flagged">Nothing suspicious was found in this code.</string>
+    <string name="code_contents">Code contents</string>
+    <string name="host_label">Destination</string>
+    <string name="open_link">Open link</string>
+    <string name="open_link_risky">Open anyway</string>
+    <string name="copy_payload">Copy</string>
+    <string name="share_report">Share</string>
+    <string name="scan_again">Scan another code</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="no_browser">No app can open this link</string>
+    <string name="open_warning_title">Open this link?</string>
+    <string name="open_warning_body">This code was flagged as a possible scam. If you continue, never enter your OTP, PIN or card details.</string>
+    <string name="open_warning_confirm">Open anyway</string>
+    <string name="cancel">Cancel</string>
+    <string name="share_text">Scam Scanner check:
+%1$s
+Risk score: %2$d/100 (%3$s)
+%4$s</string>
+</resources>

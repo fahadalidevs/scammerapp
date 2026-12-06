@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_70">#B8FFFFFF</color>
+    <color name="white_90">#E6FFFFFF</color>
+
+    <!-- Brand: blue into violet -->
+    <color name="brand_primary">#3D6EF5</color>
+    <color name="brand_on_primary">#FFFFFFFF</color>
+    <color name="brand_secondary">#6A45F0</color>
+    <color name="brand_on_secondary">#FFFFFFFF</color>
+    <color name="brand_container">#E3EBFF</color>
+    <color name="brand_on_container">#1B3A9E</color>
+    <color name="on_white">#1B3A9E</color>
+
+    <!-- Hero gradient -->
+    <color name="hero_start">#3D78FF</color>
+    <color name="hero_end">#6A45F0</color>
+    <color name="hero_soft">#E9EEFF</color>
+
+    <!-- Surfaces -->
+    <color name="app_background">#F2F4FC</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_container">#F7F8FE</color>
+    <color name="surface_container_high">#EDF1FB</color>
+    <color name="on_surface">#12172A</color>
+    <color name="on_surface_variant">#5C6478</color>
+    <color name="outline">#E3E7F3</color>
+    <color name="outline_variant">#EDF0F8</color>
+
+    <!-- Pastel tool tiles -->
+    <color name="tile_blue_bg">#E3ECFF</color>
+    <color name="tile_blue_fg">#2F5FE0</color>
+    <color name="tile_peach_bg">#FFE9DC</color>
+    <color name="tile_peach_fg">#D9601F</color>
+    <color name="tile_pink_bg">#FFE3EC</color>
+    <color name="tile_pink_fg">#D2497A</color>
+    <color name="tile_mint_bg">#DCF5EC</color>
+    <color name="tile_mint_fg">#0F8468</color>
+    <color name="tile_lilac_bg">#EEE6FF</color>
+    <color name="tile_lilac_fg">#6739D2</color>
+    <color name="tile_sand_bg">#FDF0D8</color>
+    <color name="tile_sand_fg">#A96F0E</color>
+
+    <!-- Severity -->
+    <color name="sev_safe">#0E9F6E</color>
+    <color name="sev_low">#D98200</color>
+    <color name="sev_medium">#E2591B</color>
+    <color name="sev_high">#D92C20</color>
+    <color name="sev_safe_container">#DCF5EA</color>
+    <color name="sev_low_container">#FDF0DC</color>
+    <color name="sev_medium_container">#FCE7DC</color>
+    <color name="sev_high_container">#FBE2E0</color>
+
+    <color name="on_sev_container">#1B2130</color>
+    <color name="scrim">#A6000000</color>
+    <color name="scanner_line">#7FA9FF</color>
+    <color name="nav_bar_tint">#0B143A</color>
+</resources>
