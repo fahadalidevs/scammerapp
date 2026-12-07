@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name">Scam Scanner</string>
+    <string name="app_name">Scam Scanner &amp; Text Tools</string>
 
-    <string name="app_title">Scam Scanner</string>
-    <string name="app_subtitle">Check a code before you trust it.</string>
+    <string name="app_title">Document &amp; Scam Scanner</string>
+    <string name="app_subtitle">Scan, OCR, Check &amp; 10 Text Tools.</string>
     <string name="works_offline">Offline</string>
 
     <string name="hero_title">Scan QR codes and barcodes</string>
@@ -11,13 +11,13 @@
 
     <string name="check_link_title">Check a link or message</string>
     <string name="check_link_hint">Paste anything you received, in case the code was printed or sent to you.</string>
-    <string name="url_hint">Link or message</string>
+    <string name="url_hint">Link, message or draft text</string>
     <string name="check_button">Check it</string>
     <string name="empty_url">Paste a link or message first</string>
 
-    <string name="recent_scans">Recent scans</string>
+    <string name="recent_scans">Recent scans &amp; checks</string>
     <string name="clear_history">Clear</string>
-    <string name="no_history">Nothing scanned yet. Codes you check will be listed here so you can look at them again.</string>
+    <string name="no_history">Nothing scanned yet. Codes and text checks will be listed here.</string>
     <string name="history_meta">%1$s · %2$d/100 · %3$s</string>
     <string name="scanned_format">Scanned format: %1$s</string>
 
@@ -58,4 +58,12 @@
 %1$s
 Risk score: %2$d/100 (%3$s)
 %4$s</string>
+
+    <!-- UI Strings -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scans">Scans</string>
+    <string name="nav_safety">Safety</string>
+    <string name="nav_settings">Settings</string>
+    <string name="home_headline">Document &amp; Text Suite</string>
+    <string name="home_subline">Scan codes, analyze risk and use 10 professional text editing tools.</string>
 </resources>
