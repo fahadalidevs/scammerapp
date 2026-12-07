@@ -82,7 +82,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="26dp"
-                    android:text="@string/home_headline"
+                    android:text="@string/hero_title"
                     android:textAppearance="@style/TextAppearance.Material3.HeadlineMedium"
                     android:textColor="@color/white"
                     android:textStyle="bold" />
@@ -93,7 +93,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
                     android:lineSpacingMultiplier="1.2"
-                    android:text="@string/home_subline"
+                    android:text="@string/hero_subtitle"
                     android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
                     android:textColor="@color/white_90" />
             </LinearLayout>
@@ -163,37 +163,6 @@
                             android:text="@string/open_camera"
                             android:textAppearance="@style/TextAppearance.ScammerApp.Button"
                             android:textColor="@color/white" />
-                    </LinearLayout>
-
-                    <!-- Professional 10 Text Tools Button -->
-                    <LinearLayout
-                        android:id="@+id/textToolsButton"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="10dp"
-                        android:background="@drawable/bg_chip"
-                        android:backgroundTint="@color/brand_container"
-                        android:clickable="true"
-                        android:focusable="true"
-                        android:foreground="?attr/selectableItemBackground"
-                        android:gravity="center"
-                        android:orientation="horizontal"
-                        android:paddingVertical="12dp">
-
-                        <ImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:contentDescription="Text Tools"
-                            android:src="@drawable/ic_list"
-                            app:tint="@color/brand_primary" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginStart="10dp"
-                            android:text="10 Professional Text Tools"
-                            android:textAppearance="@style/TextAppearance.ScammerApp.Button"
-                            android:textColor="@color/brand_primary" />
                     </LinearLayout>
 
                 </LinearLayout>
