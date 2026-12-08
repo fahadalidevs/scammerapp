@@ -59,9 +59,48 @@
 Risk score: %2$d/100 (%3$s)
 %4$s</string>
 
-    <!-- Navigation strings -->
+    <!-- Additional UI Strings for Fragments and Navigation -->
     <string name="nav_home">Home</string>
     <string name="nav_scans">Scans</string>
     <string name="nav_safety">Safety</string>
     <string name="nav_settings">Settings</string>
+
+    <string name="home_headline">Scam Scanner Pro</string>
+    <string name="home_subline">Protect yourself from malicious QR codes and links.</string>
+
+    <string name="home_tile_scan">Scan QR</string>
+    <string name="home_tile_barcode">Barcode</string>
+    <string name="home_tile_link">Check Link</string>
+    <string name="home_tile_history">History</string>
+
+    <string name="safety_subtitle">Safety &amp; Protection Guide</string>
+    <string name="how_it_works">How It Works</string>
+    <string name="step_one">1. Scan or paste code</string>
+    <string name="step_two">2. Intelligent analysis</string>
+    <string name="step_three">3. Risk assessment</string>
+    <string name="what_we_look_for">What We Look For</string>
+    <string name="signal_lookalike">Lookalike domains</string>
+    <string name="signal_shortlink">Suspicious shortlinks</string>
+    <string name="signal_urgency">Urgency triggers</string>
+    <string name="signal_clean">Clean indicators</string>
+    <string name="supported_codes">Supported Codes</string>
+    <string name="privacy_title">Privacy First</string>
+    <string name="privacy_body">All checks run locally on your device.</string>
+
+    <string name="scans_subtitle">Your Scan History</string>
+    <string name="scans_search_hint">Search previous scans…</string>
+    <string name="filter_all">All</string>
+    <string name="scans_count">Scans count</string>
+
+    <string name="settings_profile_name">User Profile</string>
+    <string name="settings_profile_subtitle">Manage preferences</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_dark_mode_hint">Enable dark theme</string>
+    <string name="settings_data">Data Management</string>
+    <string name="settings_clear_history">Clear History</string>
+    <string name="settings_clear_history_hint">Remove all saved scans and history items</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_about">About Scam Scanner</string>
+    <string name="settings_footer">Scam Scanner v1.0 • 100% Offline &amp; Secure</string>
 </resources>

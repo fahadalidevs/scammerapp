@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/main"
     android:layout_width="match_parent"
@@ -8,21 +8,24 @@
 
     <androidx.core.widget.NestedScrollView
         android:id="@+id/homeScroll"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
         android:background="@color/app_background"
         android:clipToPadding="false"
         android:fillViewport="true"
-        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        app:layout_constraintBottom_toTopOf="@id/bottomNav"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:baselineAligned="false"
             android:clipChildren="false"
             android:orientation="vertical"
-            android:paddingBottom="96dp">
+            android:paddingBottom="56dp">
 
-            <!-- Header -->
             <LinearLayout
                 android:id="@+id/homeHeader"
                 android:layout_width="match_parent"
@@ -75,6 +78,16 @@
                             android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
                             android:textColor="@color/white_70" />
                     </LinearLayout>
+
+                    <ImageButton
+                        android:id="@+id/homeSettingsButton"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:background="@drawable/bg_logo_circle"
+                        android:contentDescription="@string/nav_settings"
+                        android:padding="9dp"
+                        android:src="@drawable/ic_person"
+                        app:tint="@color/white" />
                 </LinearLayout>
 
                 <TextView
@@ -82,7 +95,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="26dp"
-                    android:text="@string/hero_title"
+                    android:text="@string/home_headline"
                     android:textAppearance="@style/TextAppearance.Material3.HeadlineMedium"
                     android:textColor="@color/white"
                     android:textStyle="bold" />
@@ -93,12 +106,11 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
                     android:lineSpacingMultiplier="1.2"
-                    android:text="@string/hero_subtitle"
+                    android:text="@string/home_subline"
                     android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
                     android:textColor="@color/white_90" />
             </LinearLayout>
 
-            <!-- Actions Card -->
             <com.google.android.material.card.MaterialCardView
                 style="@style/Widget.ScammerApp.Card"
                 android:layout_width="match_parent"
@@ -111,36 +123,162 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical"
-                    android:paddingHorizontal="16dp"
+                    android:paddingHorizontal="8dp"
                     android:paddingVertical="16dp">
 
-                    <com.google.android.material.textfield.TextInputLayout
-                        android:id="@+id/urlInputLayout"
-                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:hint="@string/url_hint">
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
 
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/urlInput"
-                            android:layout_width="match_parent"
+                        <LinearLayout
+                            android:id="@+id/tileScan"
+                            android:layout_width="0dp"
                             android:layout_height="wrap_content"
-                            android:inputType="textUri|textLongMessage"
-                            android:maxLines="2" />
-                    </com.google.android.material.textfield.TextInputLayout>
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:paddingVertical="4dp">
 
-                    <Button
-                        android:id="@+id/checkButton"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="12dp"
-                        android:text="@string/check_button" />
+                            <FrameLayout
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:background="@drawable/bg_tile"
+                                android:backgroundTint="@color/tile_blue_bg">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="@string/home_tile_scan"
+                                    android:src="@drawable/ic_scan"
+                                    app:tint="@color/tile_blue_fg" />
+                            </FrameLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="@string/home_tile_scan"
+                                android:textAppearance="@style/TextAppearance.ScammerApp.TileLabel" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/tileBarcode"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:paddingVertical="4dp">
+
+                            <FrameLayout
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:background="@drawable/bg_tile"
+                                android:backgroundTint="@color/tile_peach_bg">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="@string/home_tile_barcode"
+                                    android:src="@drawable/ic_barcode"
+                                    app:tint="@color/tile_peach_fg" />
+                            </FrameLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="@string/home_tile_barcode"
+                                android:textAppearance="@style/TextAppearance.ScammerApp.TileLabel" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/tileLink"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:paddingVertical="4dp">
+
+                            <FrameLayout
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:background="@drawable/bg_tile"
+                                android:backgroundTint="@color/tile_mint_bg">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="@string/home_tile_link"
+                                    android:src="@drawable/ic_link"
+                                    app:tint="@color/tile_mint_fg" />
+                            </FrameLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="@string/home_tile_link"
+                                android:textAppearance="@style/TextAppearance.ScammerApp.TileLabel" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/tileHistory"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:paddingVertical="4dp">
+
+                            <FrameLayout
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:background="@drawable/bg_tile"
+                                android:backgroundTint="@color/tile_lilac_bg">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="@string/home_tile_history"
+                                    android:src="@drawable/ic_history"
+                                    app:tint="@color/tile_lilac_fg" />
+                            </FrameLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="@string/home_tile_history"
+                                android:textAppearance="@style/TextAppearance.ScammerApp.TileLabel" />
+                        </LinearLayout>
+                    </LinearLayout>
 
                     <LinearLayout
                         android:id="@+id/scanButton"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="12dp"
+                        android:layout_marginHorizontal="8dp"
+                        android:layout_marginTop="16dp"
                         android:background="@drawable/bg_button_gradient"
                         android:clickable="true"
                         android:focusable="true"
@@ -164,79 +302,154 @@
                             android:textAppearance="@style/TextAppearance.ScammerApp.Button"
                             android:textColor="@color/white" />
                     </LinearLayout>
-
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Recent History Section -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.ScammerApp.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <FrameLayout
+                            android:layout_width="34dp"
+                            android:layout_height="34dp"
+                            android:background="@drawable/bg_tile"
+                            android:backgroundTint="@color/tile_mint_bg">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="center"
+                                android:contentDescription="@string/check_link_title"
+                                android:src="@drawable/ic_link"
+                                app:tint="@color/tile_mint_fg" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_weight="1"
+                            android:text="@string/check_link_title"
+                            android:textAppearance="@style/TextAppearance.ScammerApp.SectionTitle" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/check_link_hint"
+                        android:textAppearance="@style/TextAppearance.ScammerApp.Body" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/urlInputLayout"
+                        style="@style/Widget.ScammerApp.TextField"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:hint="@string/url_hint"
+                        app:startIconDrawable="@drawable/ic_search"
+                        app:startIconTint="@color/on_surface_variant">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/urlInput"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:imeOptions="actionDone"
+                            android:inputType="textUri|textMultiLine"
+                            android:maxLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/checkButton"
+                        style="@style/Widget.ScammerApp.Button.Tonal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="@string/check_button"
+                        app:icon="@drawable/ic_check"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/brand_on_container" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:paddingHorizontal="16dp"
-                android:paddingTop="20dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
-
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="@string/recent_scans"
-                        android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
-                        android:textColor="@color/on_surface"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/historyCount"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_chip"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="2dp"
-                        android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
-                        android:textColor="@color/brand_primary" />
-
-                    <TextView
-                        android:id="@+id/clearButton"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="12dp"
-                        android:text="@string/clear_history"
-                        android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
-                        android:textColor="@color/brand_primary" />
-                </LinearLayout>
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="24dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
 
                 <TextView
-                    android:id="@+id/emptyHistory"
-                    android:layout_width="match_parent"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="24dp"
-                    android:gravity="center"
-                    android:text="@string/no_history"
-                    android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
-                    android:textColor="@color/on_surface_variant" />
+                    android:layout_weight="1"
+                    android:text="@string/recent_scans"
+                    android:textAppearance="@style/TextAppearance.ScammerApp.SectionTitle" />
 
-                <LinearLayout
-                    android:id="@+id/historyContainer"
-                    android:layout_width="match_parent"
+                <TextView
+                    android:id="@+id/historyCount"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:orientation="vertical" />
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:minWidth="24dp"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="3dp"
+                    android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
+                    android:textColor="@color/brand_on_container" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/clearButton"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/clear_history" />
             </LinearLayout>
 
+            <TextView
+                android:id="@+id/emptyHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_soft_card"
+                android:gravity="center"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="28dp"
+                android:text="@string/no_history"
+                android:textAppearance="@style/TextAppearance.ScammerApp.Body" />
+
+            <LinearLayout
+                android:id="@+id/historyContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical" />
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNav"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_gravity="bottom"
         android:background="@drawable/bg_nav_bar"
         app:elevation="10dp"
         app:itemActiveIndicatorStyle="@style/Widget.ScammerApp.NavIndicator"
@@ -244,18 +457,24 @@
         app:itemIconTint="@color/nav_item_tint"
         app:itemTextColor="@color/nav_item_tint"
         app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:menu="@menu/bottom_nav" />
 
     <FrameLayout
         android:id="@+id/scanFab"
         android:layout_width="@dimen/scan_fab_size"
         android:layout_height="@dimen/scan_fab_size"
-        android:layout_gravity="bottom|center"
-        android:layout_marginBottom="28dp"
         android:background="@drawable/bg_fab_gradient"
         android:contentDescription="@string/open_camera"
-        android:elevation="12dp"
-        android:foreground="?attr/selectableItemBackgroundBorderless">
+        android:elevation="8dp"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:translationY="-6dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomNav"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/bottomNav">
 
         <ImageView
             android:layout_width="26dp"
@@ -265,5 +484,4 @@
             android:src="@drawable/ic_scan"
             app:tint="@color/white" />
     </FrameLayout>
-
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
